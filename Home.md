@@ -3,6 +3,6 @@ Welcome to the Living Bridge Project wiki! The purpose of the Living Bridge Proj
 For more information and access to our data please visit our website [livingbridge.unh.edu](livingbridge.unh.edu).
 
 # Systems:
-Turbine Deployment Platform
-Estuarian Instrumentation
-Structural Health Monitoring Instrumentation
+* Turbine Deployment Platform
+* Estuarian Instrumentation
+* Structural Health Monitoring Instrumentation

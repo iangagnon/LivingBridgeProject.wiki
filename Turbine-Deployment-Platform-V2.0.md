@@ -29,8 +29,9 @@ The spanning beam can be moved forward or backwards along the sides of the moon 
 
 UNH has two permitted tidal energy test sites. Both of these sites are at bridges in New Hampshire's Great Bay/Piscataqua River Estuary. Please click on the links below for a description of each test site.
 
-* The General Sullivan Bridge Test Site
+* [The General Sullivan Bridge Test Site](https://github.com/iangagnon/LivingBridgeProject/wiki/The-General-Sullivan-Bridge-Test-Site)
 * [The Memorial Bridge - Living Bridge Project Test Site](https://github.com/iangagnon/LivingBridgeProject/wiki/The-Memorial-Bridge---Living-Bridge-Project-Test-Site)
+
 
 ## Energy Management
 

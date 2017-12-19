@@ -1,9 +1,6 @@
 The turbine deployment platform (TDP) built for the Living Bridge Project is the second TDP built by UNH. It measures 49' long by 18' abreast and has a maximum hull draft of 2' (turbine rotors will increase this draft in the deployed position). It was designed to be able to deploy a turbine with a flow intercepting rotor area of 9m\^2. in 2.05m/s currents, 2.5' waves and 45mph winds. It can accommodate both cross-flow and axial flow turbines. Questions regarding the use of the TDP should be directed to [Professor Martin Wosnik](mailto:martin.wosnik@unh.edu).
 
-- turbine deployment depth(s)
 - maximum turbine thrust
-- type of turbines that can be tested
-- number of turbines that can be integrated
 - instrumentation
 - data acquisition
 - grid connection / load bank ?
@@ -20,7 +17,17 @@ The turbine deployment platform (TDP) built for the Living Bridge Project is the
 | Hull displacement | 818 Nm |
 | Moon pool dimensions (length, width) |18' 10-1/4", 12' 1-1/2" |
 
-The spanning beam can be moved forward or backwards along the sides of the moon pool. Typically turbine rotors are positioned with the top of the rotor just below the bottom of the pontoons when in the deployed position. This puts the top of the rotor approximately 0.5m below the water surface.
+## Turbine Mounting
+
+The TDP uses a turbine pitching mechanism to pivot the turbine rotor into and out of the moon pool for testing. This pitching mechanism has a spanning beam which spans the moon pool and provides a bolting location for turbines to mount to. The bolt pattern for this mechanism is shown below.
+
+ ![](<iframe src="https://widgets.figshare.com/articles/5716180/embed?show_title=1" width="3308" height="2339" frameborder="0"></iframe>)
+
+The spanning beam can be moved forward or backwards along the sides of the moon pool. Typically turbine rotors are positioned with the top of the rotor just below the bottom of the pontoons when in the deployed position. This puts the top of the rotor approximately 0.5m below the water surface. The TDP is designed to accomadate just one turbine, though it's large moon pool could be adapted for the testing of multiple smaller turbines in an array. The TDP V1.1 could also be used in conjunction with TDP V2.0 to test two turbines in an array.
+
+## Energy Management
+
+
 
 Instrumentation mounting can be accommodated in the following locations:
 A description of the instrumentation that the TDP is typically equipped with can be found on the [instrumentation page](https://github.com/iangagnon/LivingBridgeProject/wiki/Instrumentation). 

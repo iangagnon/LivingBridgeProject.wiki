@@ -10,8 +10,9 @@ The turbine deployment platform (TDP) built for the Living Bridge Project is the
 | Designed tidal current test speed (smaller rotors can be tested in faster speeds) | 2.05 m/s |
 | Designed wave height(H<sub>s<\sub>) | 2.5 ft |
 | Designed wind speed | 45mph |
-| Hull draft | 240 Nm |
-| Hull displacement | 818 Nm |
+| Hull draft | 2 ft |
+| Hull displacement | 15 m<sup>3</sup> |
+| Approximate weight (including turbine) | 33,200 lb |
 | Moon pool dimensions (length, width) |18' 10-1/4", 12' 1-1/2" |
 
 ## Turbine Mounting

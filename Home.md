@@ -4,5 +4,5 @@ For more information and access to our data please visit our website [livingbrid
 
 # Systems:
 * [Turbine Deployment Platform](https://github.com/iangagnon/LivingBridgeProject/wiki/Turbine-Deployment-Platform-V2.0)
-* [Estuarian Instrumentation](https://github.com/iangagnon/LivingBridgeProject/wiki/Instrumentation)
+* [Estuarine Instrumentation](https://github.com/iangagnon/LivingBridgeProject/wiki/Instrumentation)
 * Structural Health Monitoring Instrumentation

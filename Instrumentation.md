@@ -7,7 +7,7 @@ The TDP comes equipped with the following equipment:
 * 1 Airmar 200WX Weather Station
 * 2 LCM Systems 100kN PTC-1 Low Profile Stainless Steel Load cells for measuring rotor thrust
 
-A MacArtney underwater multiplexer (MUX) is used to multiplex the signals from the multiple instruments onto one clock and onto one data cable. Extra ports are available on the MUX.
+A MacArtney underwater multiplexer (MUX) is used to multiplex the signals from the multiple instruments onto one clock and onto one data cable. Extra ports are available on the MUX. The data from these instruments is uploaded to an online database where the public can freely access it.
 
 A NI DAQ based data acquisition system is currently under development.
 

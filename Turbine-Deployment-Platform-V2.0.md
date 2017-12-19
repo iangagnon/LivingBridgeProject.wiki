@@ -23,14 +23,14 @@ The TDP uses a turbine pitching mechanism to pivot the turbine rotor into and ou
 
 ![](https://ndownloader.figshare.com/files/10035868/preview/10035868/preview.jpg)
 
-The spanning beam can be moved forward or backwards along the sides of the moon pool. Typically turbine rotors are positioned with the top of the rotor just below the bottom of the pontoons when in the deployed position. This puts the top of the rotor approximately 0.5m below the water surface. The TDP is designed to accomadate just one turbine, though it's large moon pool could be adapted for the testing of multiple smaller turbines in an array. The TDP V1.1 could also be used in conjunction with TDP V2.0 to test two turbines in an array.
+The spanning beam can be moved forward or backwards along the sides of the moon pool. Typically, turbine rotors are positioned with the top of the rotor just below the bottom of the pontoons when in the deployed position. This puts the top of the rotor approximately 0.5 m below the water surface. The TDP is designed to accommodate just one turbine, though it's large moon pool could be adapted for the testing of multiple smaller turbines in an array. The TDP V1.1 could also be used in conjunction with TDP V2.0 to test two turbines in an array.
 
 ## Test Sites
 
 UNH has two permitted tidal energy test sites. Both of these sites are at bridges in New Hampshire's Great Bay/Piscataqua River Estuary. Please click on the links below for a description of each test site.
 
 * The General Sullivan Bridge Test Site
-* The Memorial Bridge - Living Bridge Project Test Site
+* [The Memorial Bridge - Living Bridge Project Test Site](https://github.com/iangagnon/LivingBridgeProject/wiki/The-Memorial-Bridge---Living-Bridge-Project-Test-Site)
 
 ## Energy Management
 

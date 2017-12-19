@@ -21,7 +21,7 @@ The turbine deployment platform (TDP) built for the Living Bridge Project is the
 
 The TDP uses a turbine pitching mechanism to pivot the turbine rotor into and out of the moon pool for testing. This pitching mechanism has a spanning beam which spans the moon pool and provides a bolting location for turbines to mount to. The bolt pattern for this mechanism is shown below.
 
- ![](<iframe src="https://widgets.figshare.com/articles/5716180/embed?show_title=1" width="3308" height="2339" frameborder="0"></iframe>)
+![](https://ndownloader.figshare.com/files/10035868/preview/10035868/preview.jpg)
 
 The spanning beam can be moved forward or backwards along the sides of the moon pool. Typically turbine rotors are positioned with the top of the rotor just below the bottom of the pontoons when in the deployed position. This puts the top of the rotor approximately 0.5m below the water surface. The TDP is designed to accomadate just one turbine, though it's large moon pool could be adapted for the testing of multiple smaller turbines in an array. The TDP V1.1 could also be used in conjunction with TDP V2.0 to test two turbines in an array.
 

@@ -2,9 +2,6 @@ The turbine deployment platform (TDP) built for the Living Bridge Project is the
 
 ![](https://github.com/iangagnon/LivingBridgeProject/blob/master/UNH%20TDP.PNG)
 
-- instrumentation
-- data acquisition
-
 ## Specifications summary
 
 | Spec | Value |

@@ -1,6 +1,28 @@
-The turbine deployment platform (TDP) built for the Living Bridge Project is the second TDP built by UNH. It measures 49' long by 18' abreast and has a maximum draft of 2' (turbine rotors will increase this draft in the deployed position). It was designed to be able to deploy a turbine with a flow intercepting rotor area of 9m\^2 in 2.05m/s currents, 2.5' waves and 45mph winds. It can accommodate both cross-flow and axial flow turbines.
+The turbine deployment platform (TDP) built for the Living Bridge Project is the second TDP built by UNH. It measures 49' long by 18' abreast and has a maximum hull draft of 2' (turbine rotors will increase this draft in the deployed position). It was designed to be able to deploy a turbine with a flow intercepting rotor area of 9m\^2. in 2.05m/s currents, 2.5' waves and 45mph winds. It can accommodate both cross-flow and axial flow turbines. Questions regarding the use of the TDP should be directed to [Professor Martin Wosnik](mailto:martin.wosnik@unh.edu).
 
-It's moon pool dimensions are:
+- turbine deployment depth(s)
+- maximum turbine thrust
+- type of turbines that can be tested
+- number of turbines that can be integrated
+- instrumentation
+- data acquisition
+- grid connection / load bank ?
+
+## Specifications summary
+
+| Spec | Value |
+|------|-------|
+| Designed turbine rotor frontal area | 9 m<sup>2</sup> |
+| Designed tidal current test speed (smaller rotors can be tested in faster speeds) | 2.05 m/s |
+| Designed wave height(H<sub>s<\sub>) | 2.5 ft |
+| Designed wind speed | 45mph |
+| Hull draft | 240 Nm |
+| Hull displacement | 818 Nm |
+| Moon pool dimensions (length, width) |18' 10-1/4", 12' 1-1/2" |
+
+The spanning beam can be moved forward or backwards along the sides of the moon pool. Typically turbine rotors are positioned with the top of the rotor just below the bottom of the pontoons when in the deployed position. This puts the top of the rotor approximately 0.5m below the water surface.
+
 Instrumentation mounting can be accommodated in the following locations:
+A description of the instrumentation that the TDP is typically equipped with can be found on the [instrumentation page](https://github.com/iangagnon/LivingBridgeProject/wiki/Instrumentation). 
 
-UNH can supply all infrastructure necessary for mounting a turbine to the platform. The TDP was also built by a local marine contractor who can be hired as needed.
+UNH can supply all infrastructure necessary for mounting a turbine to the platform at the [Judd Gregg Marine Research Complex](https://marine.unh.edu/facility/judd-gregg-marine-research-complex) in New Castle New Hampshire and then provide support vessels for the operation and maintenance of the turbine. Descriptions of the most commonly used infrastructure at the Judd Gregg Marine Research Complex can be found on the [support infrastructure](https://github.com/iangagnon/LivingBridgeProject/wiki/Support-Infrastructure) page. The TDP was also built by a local marine contractor who can be hired as needed.

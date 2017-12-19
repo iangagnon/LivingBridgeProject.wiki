@@ -37,7 +37,7 @@ With power electronics on board, the TDP is capable of operating in either a sta
 
 ## Instrumentation 
 
-Instrumentation mounting can be accommodated in the following locations:
+Instrumentation and auxiliary device mounting can be accommodated in the following locations indicated by the blue lines:
 
 ![](https://github.com/iangagnon/LivingBridgeProject/blob/master/InstrumentationMountingLocations.PNG)
 

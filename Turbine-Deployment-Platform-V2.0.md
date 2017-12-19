@@ -5,7 +5,6 @@ The turbine deployment platform (TDP) built for the Living Bridge Project is the
 - maximum turbine thrust
 - instrumentation
 - data acquisition
-- grid connection / load bank ?
 
 ## Specifications summary
 
@@ -27,13 +26,22 @@ The TDP uses a turbine pitching mechanism to pivot the turbine rotor into and ou
 
 The spanning beam can be moved forward or backwards along the sides of the moon pool. Typically turbine rotors are positioned with the top of the rotor just below the bottom of the pontoons when in the deployed position. This puts the top of the rotor approximately 0.5m below the water surface. The TDP is designed to accomadate just one turbine, though it's large moon pool could be adapted for the testing of multiple smaller turbines in an array. The TDP V1.1 could also be used in conjunction with TDP V2.0 to test two turbines in an array.
 
+## Test Sites
+
+UNH has two permitted tidal energy test sites. Both of these sites are at bridges in New Hampshire's Great Bay/Piscataqua River Estuary. Please click on the links below for a description of each test site.
+
+* The General Sullivan Bridge Test Site
+* The Memorial Bridge - Living Bridge Project Test Site
+
 ## Energy Management
 
-With power electronics on board, the TDP is capable of operating in either a stand alone, or grid-tied net-metering configuration.
+With power electronics on board, the TDP is capable of operating in either a stand alone, or grid-tied net-metering configuration depending on which site it is deployed at.
 
 ## Instrumentation 
 
 Instrumentation mounting can be accommodated in the following locations:
-A description of the instrumentation that the TDP is typically equipped with can be found on the [instrumentation page](https://github.com/iangagnon/LivingBridgeProject/wiki/Instrumentation). 
+A description of the instrumentation and data acquisition system that the TDP is typically equipped with can be found on the [instrumentation page](https://github.com/iangagnon/LivingBridgeProject/wiki/Instrumentation). 
+
+## Auxiliary Infrastructure
 
 UNH can supply all infrastructure necessary for mounting a turbine to the platform at the [Judd Gregg Marine Research Complex](https://marine.unh.edu/facility/judd-gregg-marine-research-complex) in New Castle New Hampshire and then provide support vessels for the operation and maintenance of the turbine. Descriptions of the most commonly used infrastructure at the Judd Gregg Marine Research Complex can be found on the [support infrastructure](https://github.com/iangagnon/LivingBridgeProject/wiki/Support-Infrastructure) page. The TDP was also built by a local marine contractor who can be hired as needed.

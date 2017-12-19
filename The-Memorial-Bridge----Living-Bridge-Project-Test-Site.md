@@ -10,3 +10,6 @@ A resource assessment for the site was performed. A report detailing this resour
 | Mean Kinetic Power Asymmetry  | 5.02 |
 | Maximum Tidal Current Speed | 2.05 m/s |
 | Ebb/Flood Directional Asymmetry | -5.04<sup>o</sup> |
+
+[NOAA Tidal Current Speed Predictions For the Site](https://tidesandcurrents.noaa.gov/noaacurrents/Stations?g=466)
+[NOAA tidal elevation predictions for the site](https://tidesandcurrents.noaa.gov/noaatidepredictions.html?id=8419870)

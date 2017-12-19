@@ -1,6 +1,6 @@
-The Memorial Bridge - Living Bridge Test Site was developed as a part of the National Science Foundation sponsored [Living Bridge Project](https://www.nsf.gov/news/special_reports/science_nation/livingbridge.jsp) [#1430260](https://www.nsf.gov/awardsearch/showAward?AWD_ID=1430260).
+The Memorial Bridge - Living Bridge Test Site was developed as a part of the National Science Foundation sponsored [Living Bridge Project](livingbridge.unh.edu) grant number [#1430260](https://www.nsf.gov/awardsearch/showAward?AWD_ID=1430260).
 
-[![NSF Science Nation Video](https://img.youtube.com/vi/-zntRsz8lJI&t=102s/0.jpg)](https://www.youtube.com/watch?v=-zntRsz8lJI&t=102s)
+[![NSF Science Nation Video](https://github.com/iangagnon/LivingBridgeProject/blob/master/LivingBridgeNSFVideo.PNG)](https://www.youtube.com/watch?v=-zntRsz8lJI&t=102s)
 
 A resource assessment for the site was performed. This report is in preparation for publishing. It showed that
 

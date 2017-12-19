@@ -2,7 +2,6 @@ The turbine deployment platform (TDP) built for the Living Bridge Project is the
 
 
 
-- maximum turbine thrust
 - instrumentation
 - data acquisition
 

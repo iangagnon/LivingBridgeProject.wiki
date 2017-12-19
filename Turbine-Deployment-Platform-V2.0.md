@@ -38,6 +38,9 @@ With power electronics on board, the TDP is capable of operating in either a sta
 ## Instrumentation 
 
 Instrumentation mounting can be accommodated in the following locations:
+
+![](https://github.com/iangagnon/LivingBridgeProject/blob/master/InstrumentationMountingLocations.PNG)
+
 A description of the instrumentation and data acquisition system that the TDP is typically equipped with can be found on the [instrumentation page](https://github.com/iangagnon/LivingBridgeProject/wiki/Instrumentation). 
 
 ## Auxiliary Infrastructure

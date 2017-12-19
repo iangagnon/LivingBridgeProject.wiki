@@ -1,0 +1,1 @@
+The General Sullivan Bridge Test Site was UNH's first tidal energy test site and was permitted as a part of the DOE sponsored UNH-CORE project.

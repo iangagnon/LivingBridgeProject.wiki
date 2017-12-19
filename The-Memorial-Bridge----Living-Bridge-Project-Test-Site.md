@@ -2,7 +2,7 @@ The Memorial Bridge - Living Bridge Test Site was developed as a part of the Nat
 
 [![NSF Science Nation Video](https://github.com/iangagnon/LivingBridgeProject/blob/master/LivingBridgeNSFVideo.PNG)](https://www.youtube.com/watch?v=-zntRsz8lJI&t=102s)
 
-A resource assessment for the site was performed. A report detailing this resource assessment is in preparation for publishing. It showed that
+A resource assessment for the site was performed. A report detailing this resource assessment is in preparation for publishing.
 
 | Spec | Value |
 |------|-------|

@@ -19,5 +19,6 @@ Instrumentation and auxiliary device mounting can be accommodated in the followi
 
 ## Mounting System
 
-A "Universal" mounting system has been devised which enables a range of instruments to be rapidly mounted on the TDP in many different locations. This mounting system uses off the shelf components (mainly Kee Klamp structural pipe fittings and 2" schedule 80 pipe) to affordably mount the instruments in a reconfigurable scheme. The mounts are designed to withstand the tidal currents and waves at the [Memorial Bridge - Living Bridge Project Test Site](https://github.com/iangagnon/LivingBridgeProject/wiki/The-Memorial-Bridge----Living-Bridge-Project-Test-Site).
+A "Universal" mounting system has been devised which enables a range of instruments to be rapidly mounted on the TDP in many different locations. This mounting system uses off the shelf components (mainly Kee Klamp structural pipe fittings and 2" schedule 80 pipe) to affordably mount the instruments in a reconfigurable scheme. The mounts are designed to withstand the tidal currents and waves at the [Memorial Bridge - Living Bridge Project Test Site](https://github.com/iangagnon/LivingBridgeProject/wiki/The-Memorial-Bridge----Living-Bridge-Project-Test-Site). The ADCP mount is shown below as an example.
+![](https://github.com/iangagnon/LivingBridgeProject/blob/master/ADCPMount.PNG)
 

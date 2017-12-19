@@ -1,5 +1,7 @@
 The turbine deployment platform (TDP) built for the Living Bridge Project is the second TDP built by UNH. It measures 49' long by 18' abreast and has a maximum hull draft of 2' (turbine rotors will increase this draft in the deployed position). It was designed to be able to deploy a turbine with a flow intercepting rotor area of 9m\^2. in 2.05m/s currents, 2.5' waves and 45mph winds. It can accommodate both cross-flow and axial flow turbines. Questions regarding the use of the TDP should be directed to [Professor Martin Wosnik](mailto:martin.wosnik@unh.edu).
 
+
+
 - maximum turbine thrust
 - instrumentation
 - data acquisition
@@ -27,7 +29,9 @@ The spanning beam can be moved forward or backwards along the sides of the moon 
 
 ## Energy Management
 
+With power electronics on board, the TDP is capable of operating in either a stand alone, or grid-tied net-metering configuration.
 
+## Instrumentation 
 
 Instrumentation mounting can be accommodated in the following locations:
 A description of the instrumentation that the TDP is typically equipped with can be found on the [instrumentation page](https://github.com/iangagnon/LivingBridgeProject/wiki/Instrumentation). 

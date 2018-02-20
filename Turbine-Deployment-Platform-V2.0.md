@@ -13,7 +13,7 @@ UNH built its second Turbine Deployment Platform (TDP) in 2016. It measures 49' 
 | Hull draft | 2 ft |
 | Hull displacement | 15 m<sup>3</sup> |
 | Approximate weight (including turbine) | 33,200 lb |
-| Moon pool dimensions (length, width) |18' 10-1/4", 12' 1-1/2" |
+| Moon pool dimensions (length, width) |18' 10-1/4", 11' 1-1/2" |
 
 ## Turbine Mounting
 
